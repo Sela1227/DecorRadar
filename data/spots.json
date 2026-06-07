@@ -1,0 +1,16 @@
+[
+  { "id": "sample-1", "lat": 25.0478, "lng": 121.517, "category": "station", "name": "台北車站", "region": "台北市", "source": "predicted" },
+  { "id": "sample-2", "lat": 25.0297, "lng": 121.5356, "category": "park", "name": "大安森林公園", "region": "台北市", "source": "predicted" },
+  { "id": "sample-3", "lat": 25.1023, "lng": 121.5485, "category": "artgallery", "name": "國立故宮博物院", "region": "台北市", "source": "predicted" },
+  { "id": "sample-4", "lat": 24.9982, "lng": 121.581, "category": "zoo", "name": "台北市立動物園", "region": "台北市", "source": "predicted" },
+  { "id": "sample-5", "lat": 25.0372, "lng": 121.4999, "category": "shrine", "name": "艋舺龍山寺", "region": "台北市", "source": "predicted" },
+  { "id": "sample-6", "lat": 25.0174, "lng": 121.5405, "category": "university", "name": "國立臺灣大學", "region": "台北市", "source": "predicted" },
+  { "id": "sample-7", "lat": 25.175, "lng": 121.565, "category": "mountain", "name": "七星山", "region": "台北市", "source": "predicted" },
+  { "id": "sample-8", "lat": 25.0797, "lng": 121.2342, "category": "airport", "name": "桃園國際機場", "region": "桃園市", "source": "predicted" },
+  { "id": "sample-9", "lat": 24.1369, "lng": 120.6857, "category": "station", "name": "臺中車站", "region": "台中市", "source": "predicted" },
+  { "id": "sample-10", "lat": 24.158, "lng": 120.6669, "category": "artgallery", "name": "國立自然科學博物館", "region": "台中市", "source": "predicted" },
+  { "id": "sample-11", "lat": 22.6396, "lng": 120.3022, "category": "station", "name": "高雄車站", "region": "高雄市", "source": "predicted" },
+  { "id": "sample-12", "lat": 22.6573, "lng": 120.288, "category": "artgallery", "name": "高雄市立美術館", "region": "高雄市", "source": "predicted" },
+  { "id": "sample-13", "lat": 22.61, "lng": 120.266, "category": "beach", "name": "旗津海水浴場", "region": "高雄市", "source": "predicted" },
+  { "id": "sample-14", "lat": 22.997, "lng": 120.213, "category": "station", "name": "臺南車站", "region": "台南市", "source": "predicted" }
+]
